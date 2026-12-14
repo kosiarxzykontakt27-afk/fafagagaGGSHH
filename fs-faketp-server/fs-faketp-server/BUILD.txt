@@ -1,0 +1,2 @@
+Mod SERWEROWY Fabric 1.21.4. Wrzuc jar do mods/ na serwerze (+ Fabric API).
+Gracze nie potrzebuja zadnych modow. Komenda wymaga OP (poziom 2).
